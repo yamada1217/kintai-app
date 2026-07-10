@@ -1,0 +1,14 @@
+@use "./variables";
+@use "./typography";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: typography.$font-family-base;
+  min-height: 100vh;
+  margin: 0;
+}
